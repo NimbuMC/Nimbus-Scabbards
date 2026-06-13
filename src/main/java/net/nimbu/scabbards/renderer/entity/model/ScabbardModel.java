@@ -10,11 +10,12 @@ import net.minecraft.client.model.geom.builders.MeshDefinition;
 import net.minecraft.client.model.geom.builders.PartDefinition;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 
-public class ScabbardModel {
+public class ScabbardModel extends AbstractScabbardModel {
 
     private final ModelPart root;
 
     public ScabbardModel(ModelPart root){
+        super(root);
         this.root = root;
     }
 
